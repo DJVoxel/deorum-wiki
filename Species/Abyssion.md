@@ -1,13 +1,53 @@
 
 ## Appearance
+
 ## Personality
+
+## Starting [[Stats]]
+| Physical Stat | Value | Learn Rate |
+| ----- | ----- | ----- |
+| Strength | 20 | - |
+| Agility | ==30==⬆️ | - |
+| Reflexes | ==30==⬆️ | - |
+| Sight | ==40==⬆️ | - |
+| Hearing | ==60==⬆️ | - |
+| Smell | 20 | - |
+
+| Magical Stat | Value | Learn Rate |
+| ----- | ----- | ----- |
+| [[Fire]] | 5 | ==-100%==⬇️ |
+| [[Water]] | 5 | ==-100%==⬇️ |
+| [[Ice]] | 5 | ==-100%==⬇️ |
+| [[Wind]] | 5 | ==-100%==⬇️ |
+| [[Nature]] | 5 | ==-100%==⬇️ |
+| [[Earth]] | 5 | ==-100%==⬇️ |
+| [[Electric]] | 5 | ==-100%==⬇️ |
+| [[Charm]] | ==50==⬆️ | ==+20%==⬆️ |
+| [[Dark]] | - | - |
+| [[Abyss]] | ==100==⬆️ | ==+50%==⬆️ |
+| [[Blood]] | - | - |
+| [[Death]] | - | - |
+| [[Ghosting]] | - | - |
+| [[Possession]] | ==25==⬆️ | ==+20%==⬆️ |
+| [[Summoning]] | - | - |
+| All Others | - | ==-100%==⬇️ |
+
+## Weaknesses/Resistances
+| Type of Damage | Damage Taken |
+| ----- | ----- |
+| [[Light|Light Magic]] | ==+150%==⬇️ |
+
+## Starting [[Skills]]
+| Skill | Value | Learn Rate |
+| ----- | ----- | ----- |
+
 ## Abilities
 ### Strengths
-- [[Abyss]] starts at 100 and is learned 50% faster.
-- Charm starts at 50 and Possession starts at 25. Both are learned 20% faster
 - Can heal with [[Dark|Dark]]
-- Agility starts at 30, Reflexes starts at 30, sight starts at 40, and Hearing starts at 60
+
 ### Weaknesses
-- Takes 150% more damage from [[Light]]
-- Learns all [[Magic]] other than [[Magic/Abyss|Abyss]], [[Magic/Blood|Blood]], [[Summoning]], [[Possession]], [[Charm|Charm]], [[Ghosting]], [[Dark|Dark]], and [[Death]] 100% slower
 - Can only heal with [[Dark|Dark]] and potions
+
+## Rare Extras
+
+## Variants

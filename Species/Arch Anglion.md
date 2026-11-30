@@ -1,13 +1,50 @@
+## Appearance
+- Has Wings
+## Personality
+
+## Starting [[Stats]]
+| Physical Stat | Value | Learn Rate |
+| ----- | ----- | ----- |
+| Strength | ==10==⬇️ | - |
+| Agility | ==10==⬇️ | - |
+| Reflexes | ==10==⬇️ | - |
+| Sight | 20 | - |
+| Hearing | 20 | - |
+| Smell | 20 | - |
+| Choice of Strength, Reflex, or Agility | ==150 instead==⬆️ | - |
+
+| Magical Stat | Value | Learn Rate |
+| ----- | ----- | ----- |
+| [[Fire]] | 5 | ==-100%==⬇️ |
+| [[Water]] | 5 | ==-100%==⬇️ |
+| [[Ice]] | 5 | ==-100%==⬇️ |
+| [[Wind]] | 5 | ==-100%==⬇️ |
+| [[Nature]] | 5 | ==-100%==⬇️ |
+| [[Earth]] | 5 | ==-100%==⬇️ |
+| [[Electric]] | 5 | ==-100%==⬇️ |
+| [[Dark]]/[[Light]] (Combined) | ==500==⬆️ | ==+50%==⬆️ |
+| All Others | - | ==-100%==⬇️ | 
+
+## Weaknesses/Resistances
+| Type of Damage | Damage Taken |
+| ----- | ----- |
+| [[Dark]] | ==+x% (x = % of Dark/Light stat currently in Light)==⬇️ |
+| [[Light]] | ==+x% (x = % of Dark/Light stat currently in Dark)==⬇️ |
+
+## Starting [[Skills]]
+| Skill | Value | Learn Rate |
+| ----- | ----- | ----- |
+| All Weapons | ==20==⬆️ | - |
+
 ## Abilities
 ### Strengths
 - Has Wings
-- Combined total of 500 [[Dark]] and [[Light]] and Learns both 50% Faster
-  - Can form weapons out of both magics
-  - Can freely move points between [[Dark]] and [[Light]]
-  - Can [[Dark#Movement (Shadowing)|Shadow]] and [[Light#Movement|Teleport (Light)]] at start
-- Starts with 20 in all weapon [[Skills]]
-- Starts with 150 in [[Stats|Strength, Reflex, or Agility]].
+- Can form weapons out of both [[Light]] and [[Dark]]
+- Can freely move points between [[Dark]] and [[Light]]
+- Can [[Dark#Movement (Shadowing)|Shadow]] and [[Light#Movement|Teleport (Light)]] at start
+
 ### Weaknesses
-- Learns all other magics 100% slower
-- Is weak to [[Dark]] or [[Light]] based on current distribution (ex. 60% in Light, 40% in Dark means 40% Weak to Light and 60% Weak to Dark)
-- Unmodified [[Stats#Physcial Stats|Physical Stats]] start at 10 on start
+
+## Rare Extras
+
+## Variants

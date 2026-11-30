@@ -22,6 +22,10 @@
 | [[Earth]] | 5 | - |
 | [[Electric]] | 5 | - |
 
+## Weaknesses/Resistances
+| Type of Damage | Damage Taken |
+| ----- | ----- |
+
 ## Starting [[Skills]]
 | Skill | Value | Learn Rate |
 | ----- | ----- | ----- |

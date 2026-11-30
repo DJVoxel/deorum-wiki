@@ -1,0 +1,1 @@
+Rezmata. Light blue skin. Four tentacles coming off their shoulders. Green blood.
