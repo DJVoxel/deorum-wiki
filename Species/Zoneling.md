@@ -48,5 +48,7 @@
   - These points are distributed across the Physical Stats for the duration of the rage, but are lost afterwards.
 
 ## Rare Extras
+- Access to Stage 4 Enrage
+  - Theoretically possible, no recorded access
 
 ## Variants

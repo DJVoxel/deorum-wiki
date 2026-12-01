@@ -84,6 +84,7 @@ Deorum is host to an expansive quantity of humanoid species that each have their
 - [[Revcubus]]
 - [[Rezra]]
 - [[Rimoto]]
+  - [[Rezmata]]
 - [[Risu]]
 - [[Ritula]]
 - [[Sairena]]
