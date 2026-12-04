@@ -8,6 +8,7 @@ A *dimensionality* *type* magic. *Describe basic facts about the magic*
 ## Known Techniques
 *Describe common techniques here*
 ### Movement
+- Zipline/Rail grinding
 ### Buffs & Debuffs
 ### Healing
 
@@ -47,3 +48,6 @@ spellName2 -
 - Streams can be wrapped around objects
 - Streams can pierce objects and weakly influence their direction
 - Streams can be wrapped into a disk, which can be thrown as a projectile
+- Streams can form loops, which can influence other streams
+  - A loop around a stream can speed it up or slow it down
+  - A loop placed near a stream creates oscillations in that stream

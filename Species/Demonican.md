@@ -14,27 +14,34 @@
 
 | Magical Stat | Value | Learn Rate |
 | ----- | ----- | ----- |
-| [[Fire]] | ==200== ⬆️ | ==+25%== ⬆️ |
+| [[Fire]] | 200⬆️ | +25%⬆️ |
+| [[Water]] | - | Cannot Learn⬇️ |
+| [[Ice]] | - | Cannot Learn⬇️ |
 | [[Wind]] | 5 | - |
 | [[Nature]] | 5 | - |
+| [[Earth]] | - | Cannot Learn⬇️ |
 | [[Electric]] | 5 | - |
-| [[Dark]] | ==300== ⬆️ | ==+25%== ⬆️ |
-| [[Blood]] | ==5== ⬆️ | - |
+| [[Dark]] | 300⬆️ | +25%⬆️ |
+| [[Light]] | - | Cannot Learn⬇️ |
+| [[Blood]] | 5⬆️ | - |
+
+## Resistances/Vulnerabilities
+| Source | Effectiveness |
+| ----- | ----- |
+| [[Earth]] | +50%⬇️ |
 
 ## Starting [[Skills]]
 | Skill | Value | Learn Rate |
 | ----- | ----- | ----- |
-| Weapon Skill of choice | 40 | - |
+| Choice of Weapon Skill | 40⬆️ | - |
 
 ## Abilities
 ### Strengths
 - Can heal with [[Dark]]
-- Can either Fly or Teleport
+- Choice of ability to Fly or Teleport
 - Knows Demonic language
 
 ### Weaknesses
-- Cannot learn [[Water]], [[Ice]], [[Earth]] or [[Light]] magic
-- Takes 50% more damage from [[Earth]]
 
 ## Rare Extras
 

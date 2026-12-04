@@ -14,17 +14,32 @@
 
 | Magical Stat | Value | Learn Rate |
 | ----- | ----- | ----- |
+| [[Fire]] | - | Cannot Learn⬇️ |
+| [[Water]] | - | Cannot Learn⬇️ |
 | [[Ice]] | 5 | - |
-| [[Death]] | ==2== ⬆️ | ==+20%== ⬆️ |
-| [[Dark]] | ==100== ⬆️ | ==+20%== ⬆️ |
-| [[Ghosting]] | ==50== ⬆️ | - |
+| [[Wind]] | - | Cannot Learn⬇️ |
+| [[Nature]] | - | Cannot Learn⬇️ |
+| [[Earth]] | - | Cannot Learn⬇️ |
+| [[Electric]] | - | Cannot Learn⬇️ |
+| [[Dark]] | 100⬆️ | +20%⬆️ |
+| [[Light]] | - | Cannot Learn⬇️ |
+| [[Death]] | 2⬆️ | +20%⬆️ |
+| [[Ghosting]] | 50⬆️ | - |
+
+## Resistances/Vulnerabilities
+| Source | Effectiveness |
+| ----- | ----- |
+| [[Nature]] | +100%⬇️ |
+| [[Light]] | +100%⬇️ |
+
+## Starting [[Skills]]
+| Skill | Value | Learn Rate |
+| ----- | ----- | ----- |
 
 ## Abilities
 ### Strengths
 
 ### Weaknesses
-- Cannot learn [[Nature]], [[Light]], [[Electric]], [[Wind]], [[Water]], [[Earth]], or [[Fire]] magic
-- Takes 100% more damage from [[Light]] and [[Nature]]
 - Can only heal using [[Dark]] magic
 
 ## Rare Extras

@@ -22,7 +22,7 @@
 | [[Earth]] | 5 | - |
 | [[Electric]] | 5 | - |
 | [[Dark]] | 400 | +15% |
-| [[Withering]] | 400 | +15% |
+| [[Wither]] | 400 | +15% |
 
 ## Starting [[Skills]]
 | Skill | Value | Learn Rate |

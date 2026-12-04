@@ -21,17 +21,27 @@
 | [[Nature]] | 5 | - |
 | [[Earth]] | 5 | - |
 | [[Electric]] | 5 | - |
-| [[Summoning]] | ==10==⬆️ | - |
+| [[Dark]] | - (+50% when enraged)⬆️ | - |
+| [[Summoning]] | 10 (+100% when enraged)⬆️ | - |
+
+## Resistances/Vulnerabilities
+| Source | Effectiveness |
+| ----- | ----- |
+| [[Charm]] | -100% (Immune)⬆️ |
+| Poisons | -100% (Immune)⬆️ |
+| [[Telekinesis]] | +15%⬆️ |
+
+## Starting [[Skills]]
+| Skill | Value | Learn Rate |
+| ----- | ----- | ----- |
 
 ## Abilities
 ### Strengths
-- Immune to [[Charm]] and Poisons
 - When injured, can go into an "Enraged" state where [[Dark]] magic increases by 50% and [[Summoning]] increases by 100%
 - Can be broken into bits and pieces and not die
 
 ### Weaknesses
 - There is a flap on the back of their head that when opened/hit, disables their magic use. The length of time that their magic is disabled for depends on the amount of force used
-- Takes 15% more damage from [[Telekinesis]]
 
 ## Rare Extras
 

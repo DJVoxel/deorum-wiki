@@ -22,8 +22,8 @@
 | [[Earth]] | 5 | - |
 | [[Electric]] | 5 | - |
 
-## Weaknesses/Resistances
-| Type of Damage | Damage Taken |
+## Resistances/Vulnerabilities
+| Source | Effectiveness |
 | ----- | ----- |
 
 ## Starting [[Skills]]

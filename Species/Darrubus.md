@@ -14,16 +14,20 @@ Has no neck, knees or elbows. All areas "cut off" have blue flames emenating fro
 
 | Magical Stat | Value | Learn Rate |
 | ----- | ----- | ----- |
-| [[Fire]] | 5 | - |
-| [[Water]] | 5 | - |
-| [[Ice]] | 5 | - |
-| [[Wind]] | 5 | - |
-| [[Nature]] | 5 | - |
-| [[Earth]] | 5 | - |
-| [[Electric]] | 5 | - |
-| [[Charm]] | ==5== | - |
-| [[Magic Essence]] | ==5== | - |
-| [[Aether]] | ==5== | - |
+| [[Charm]] | 5⬆️ | - |
+| [[Magic Essence]] | 5⬆️ | - |
+| [[Aether]] | 5⬆️ | - |
+| All Others | - | Cannot Learn⬇️
+
+## Resistances/Vulnerabilities
+| Source | Effectiveness |
+| ----- | ----- |
+| Any | +1% per meter from torso (Detached Body Part)⬇️ |
+| Any | x5 (Body Part with flame extinguished)⬇️ |
+
+## Starting [[Skills]]
+| Skill | Value | Learn Rate |
+| ----- | ----- | ----- |
 
 ## Abilities
 ### Strengths
@@ -34,8 +38,6 @@ Has no neck, knees or elbows. All areas "cut off" have blue flames emenating fro
 - Can drain soul energy, increasing or decreasing a magical stat temporarily
 
 ### Weaknesses
-- Cannot learn any magics other than those it starts with
-- For every 1 meter a body part is away from the torso, it takes 1% more damage
 - Needs to feed off of souls and spirits via draining/exorcising
 - If a flame is struck with enough force it might go out, temporarily increasing damage recieved by that part of the body by 5x
 

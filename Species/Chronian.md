@@ -2,13 +2,44 @@
 
 ## Personality
 
+## Starting [[Stats]]
+| Physical Stat | Value | Learn Rate |
+| ----- | ----- | ----- |
+| Strength | ==5==⬇️ | - |
+| Agility | ==5==⬇️ | ==+20%==⬆️ |
+| Reflexes | ==5==⬇️ | ==+20%==⬆️ |
+| Dexterity | ==5==⬇️ | ==-20%==⬇️ |
+| Sight | 20 | - |
+| Hearing | 20 | - |
+| Smell | 20 | - |
+
+| Magical Stat | Value | Learn Rate |
+| ----- | ----- | ----- |
+| [[Fire]] | 5 | - |
+| [[Water]] | 5 | - |
+| [[Ice]] | 5 | - |
+| [[Wind]] | 5 | - |
+| [[Nature]] | 5 | - |
+| [[Earth]] | 5 | - |
+| [[Electric]] | 5 | - |
+| [[Time]] | ==15==⬆️ | ==+50%==⬆️ |
+
+## Resistances/Vulnerabilities
+| Source | Effectiveness |
+| ----- | ----- |
+| [[Telekinesis]] | ==+10%==⬆️ |
+
+## Starting [[Skills]]
+| Skill | Value | Learn Rate |
+| ----- | ----- | ----- |
+
 ## Abilities
 ### Strengths
-- Starts with 15 [[Time]] magic at birth
-- Learns Time magic 50% faster
-- [[Stats#Physical Stats|Reflexes and Agility]] increase 20% faster
+
 ### Weaknesses
 - Insomnia
-- [[Stats#Physcial Stats|Dexterity]] increases 20% slower
-- Starts with only 5 in all [[Stats#Bodily Stats|Bodily Stats]]
-- Takes 10% more damage from [[Telekinesis]]
+
+## Rare Extras
+
+## Variants
+

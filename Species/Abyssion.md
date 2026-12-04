@@ -7,35 +7,35 @@
 | Physical Stat | Value | Learn Rate |
 | ----- | ----- | ----- |
 | Strength | 20 | - |
-| Agility | ==30==⬆️ | - |
-| Reflexes | ==30==⬆️ | - |
-| Sight | ==40==⬆️ | - |
-| Hearing | ==60==⬆️ | - |
+| Agility | 30⬆️ | - |
+| Reflexes | 30⬆️ | - |
+| Sight | 40⬆️ | - |
+| Hearing | 60⬆️ | - |
 | Smell | 20 | - |
 
 | Magical Stat | Value | Learn Rate |
 | ----- | ----- | ----- |
-| [[Fire]] | 5 | ==-100%==⬇️ |
-| [[Water]] | 5 | ==-100%==⬇️ |
-| [[Ice]] | 5 | ==-100%==⬇️ |
-| [[Wind]] | 5 | ==-100%==⬇️ |
-| [[Nature]] | 5 | ==-100%==⬇️ |
-| [[Earth]] | 5 | ==-100%==⬇️ |
-| [[Electric]] | 5 | ==-100%==⬇️ |
-| [[Charm]] | ==50==⬆️ | ==+20%==⬆️ |
+| [[Fire]] | 5 | -100%⬇️ |
+| [[Water]] | 5 | -100%⬇️ |
+| [[Ice]] | 5 | -100%⬇️ |
+| [[Wind]] | 5 | -100%⬇️ |
+| [[Nature]] | 5 | -100%⬇️ |
+| [[Earth]] | 5 | -100%⬇️ |
+| [[Electric]] | 5 | -100%⬇️ |
+| [[Charm]] | 50⬆️ | +20%⬆️ |
 | [[Dark]] | - | - |
-| [[Abyss]] | ==100==⬆️ | ==+50%==⬆️ |
+| [[Abyss]] | 100⬆️ | +50%⬆️ |
 | [[Blood]] | - | - |
 | [[Death]] | - | - |
 | [[Ghosting]] | - | - |
-| [[Possession]] | ==25==⬆️ | ==+20%==⬆️ |
+| [[Possession]] | 25⬆️ | +20%⬆️ |
 | [[Summoning]] | - | - |
-| All Others | - | ==-100%==⬇️ |
+| All Others | - | -100%⬇️ |
 
-## Weaknesses/Resistances
-| Type of Damage | Damage Taken |
+## Resistances/Vulnerabilities
+| Source | Effectiveness |
 | ----- | ----- |
-| [[Light|Light Magic]] | ==+150%==⬇️ |
+| [[Light|Light Magic]] | +150%⬇️ |
 
 ## Starting [[Skills]]
 | Skill | Value | Learn Rate |

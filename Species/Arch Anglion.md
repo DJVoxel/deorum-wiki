@@ -25,7 +25,7 @@
 | [[Dark]]/[[Light]] (Combined) | ==500==⬆️ | ==+50%==⬆️ |
 | All Others | - | ==-100%==⬇️ | 
 
-## Weaknesses/Resistances
+## Resistances/Vulnerabilities
 | Type of Damage | Damage Taken |
 | ----- | ----- |
 | [[Dark]] | ==+x% (x = % of Dark/Light stat currently in Light)==⬇️ |

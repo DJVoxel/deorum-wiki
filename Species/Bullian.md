@@ -6,8 +6,8 @@ Male Bullian are normally very nice and will help others a lot, they typically l
 ## Starting [[Stats]]
 | Physical Stat | Value | Learn Rate |
 | ----- | ----- | ----- |
-| Strength | ==25==⬆️ | ==+50%==⬆️ |
-| Agility | ==25 (x4 while charging)==⬆️ | - |
+| Strength | 25⬆️ | +50%⬆️ |
+| Agility | 25 (x4 while charging)⬆️ | - |
 | Reflexes | 20 | - |
 | Sight | 20 | - |
 | Hearing | 20 | - |
@@ -23,10 +23,10 @@ Male Bullian are normally very nice and will help others a lot, they typically l
 | [[Earth]] | 5 | - |
 | [[Electric]] | 5 | - |
 
-## Weaknesses/Resistances
-| Type of Damage | Damage Taken |
+## Resistances/Vulnerabilities
+| Source | Effectiveness |
 | ----- | ----- |
-| [[Electric]] | ==+50%==⬇️ |
+| [[Electric]] | +50%⬇️ |
 
 ## Starting [[Skills]]
 | Skill | Value | Learn Rate |
