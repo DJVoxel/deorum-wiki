@@ -1,8 +1,8 @@
 ## Appearance
-- Has wings
-- Halo
+Glowing white wings, each 1-2 meters long and attached to the back.
+
 ## Personality
-Anglions are normally a serious race that won’t joke around unless they know you on a personal level. The main difference between males and females is that females are very benevolent and soft spoken while the males are much more blunt and ‘cold’.
+Anglions are normally a serious race that won’t joke around unless they know you on a personal level. Strength Anglions tend to have caring protector personalities and are generally more extroverted, although still quite serious and emotionally reserved. Agility Anglions are blunt, cold, and efficient. Both types of Anglion will only show deep emotion to those closest with them. Culturally, Anglions are racist.
 
 ## Starting [[Stats]]
 | Physical Stat | Value | Learn Rate |
@@ -52,3 +52,4 @@ Anglions are normally a serious race that won’t joke around unless they know y
 
 ## Changelog
 - Light learn rate increase used to be 25%
+- Personality split used to be based on Female or Male rather than Strength or Agility.
