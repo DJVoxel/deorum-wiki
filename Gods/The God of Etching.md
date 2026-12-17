@@ -3,21 +3,19 @@
 ### Domains
 | Domain   | Degree | Association |
 | :------: | :-----: | :------ |
-| Templates  | Sole | The God of Templates considers templates a necessary part of life, and that they serve not as strict guides, but blueprints for simplifying one's life so they may focus on what is important.    |
-| Examples | Major | The God of Templates speaks on the importance of examples, something to include in templates, so that users know how to use them correctly.     |
-
-### Responsibilities
-
-The God of Templates has the responsibility to create templates, although notably did not create this one.
+| Etchings  | Sole | The God of [[Etchings]] has an extreme degree of control over Etchings, having possibly designed them, and is one of the best etchers in existence.    |
 
 ## Boons
-
-| Main | Near-Death | Other (Specify) |
-| :------: | :-----: | :------ |
-| Example | Example | (Wartime) Example |
-| Example | Example | (Full Devotion) Example |
+| Type | Benefit |
+| :------: | :----- |
+| Main | Etchings wear out at 10% speed. |
+| Main | Understand Etchings & the creation of custom Etchings to a higher degree. |
+| Main | When struck by an etched weapon, all etchings are worth -2 levels, down to level -1. |
+| Main | Can etch with any small blade, doubling the hardness of the blade. |
+| Near Death | All etchings act as if they were +4 levels, up to level 12. | 
 
 ## Worship
+
 
 ### Beliefs
 
@@ -29,10 +27,10 @@ The God of Templates has the responsibility to create templates, although notabl
 
 ### Appearance
 
-### Relationships
 
-- **Example** - Lorum Ipsum
-- **Example** - Lorum Ipsum
+### Relationships
+- **The God of Tailoring** - The concept of embroidery is deeply rooted in both tailoring & etching, and the gods are connected through the concept.
+- **[[The God of Protection from Unknown, Otherworldly Terrors]]** - The God of Etching was permitted permanent veil access by The God of Protection from Unknown, Otherworldly Terrors for an unknown reason. This makes them the only individual other than [[The Veilkeeper]] to be granted access through him.
 
 ## Personality
 
@@ -42,6 +40,4 @@ The God of Templates has the responsibility to create templates, although notabl
 
 ## Notable Information
 
-- Example
-  - Sub-example
-- Example
+- 
