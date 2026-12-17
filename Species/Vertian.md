@@ -9,21 +9,21 @@ The first Vertian challenged authority, it is unknown if this extended to others
 ## Starting [[Stats]]
 | Physical Stat | Value | Learn Rate |
 | ----- | ----- | ----- |
-| Strength | 50 | - |
-| Agility | 50 | - |
-| Reflexes | 60 | - |
+| Strength | 50⬆️ | - |
+| Agility | 50⬆️ | - |
+| Reflexes | 60⬆️ | - |
 | Sight | 20 | - |
 | Hearing | 20 | - |
 | Smell | 20 | - |
 
 | Magical Stat | Value | Learn Rate |
 | ----- | ----- | ----- |
-| [[Conversion]] | 100 | - |
-| All Others | 100 | Cannot Learn |
+| [[Conversion]] | 100⬆️ | - |
+| All Others | - | Cannot Learn⬇️ |
 
 ## Starting [[Skills]]
 | Skill | Value | Learn Rate |
 | ----- | ----- | ----- |
-| Etching | ----- | Cannot Learn |
-| Etching | ----- | Cannot Learn |
-| All Others | ----- | 	+50%⬆️ |
+| [[Enchanting]] | - | Cannot Learn⬇️ |
+| [[Etching]] | - | Cannot Learn⬇️ |
+| All Others | - | 	+50%⬆️ |
