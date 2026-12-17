@@ -23,6 +23,7 @@ The first Vertian challenged authority, it is unknown if this extended to others
 
 ## Starting [[Skills]]
 | Skill | Value | Learn Rate |
+| ----- | ----- | ----- |
 | Etching | ----- | Cannot Learn |
 | Etching | ----- | Cannot Learn |
 | All Others | ----- | 	+50%⬆️ |
